@@ -7,6 +7,12 @@ module.exports = {
   ],
   theme: {
     extend: {
+
+        colors:{
+          socialBG:'#F5F7FB',
+          socialBlue:"#439df8"
+        },
+
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic":
